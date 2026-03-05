@@ -1,2 +1,2 @@
-# BhattIsa1.github.io
+# Everything Launcher
 Everything Launcher (comment if I should add stuff)
